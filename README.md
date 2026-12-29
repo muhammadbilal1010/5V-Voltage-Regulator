@@ -42,7 +42,7 @@ Simulated in Proteus before building. The probes in the screenshot show the filt
 3. **Zener regulation** — the 100 Ω resistor drops the excess voltage and sets the zener current; the 1N4734A in reverse breakdown holds its cathode at 5.6 V.
 4. **Emitter follower** — the zener node drives the 2N2222 base. The emitter follows one base-emitter drop below (≈4.9–5.0 V) while the transistor, not the zener, supplies the load current. Only I_load/β is drawn from the zener node, so regulation stays stiff as the load changes.
 
-Full explanation: [docs/theory.md](docs/theory.md) · Design calculations: [docs/calculations.md](docs/calculations.md)
+Full explanation: [docs/theory.md](docs/theory.md) · Design calculations: [docs/calculations.md](docs/calculations.md) · Bench testing: [docs/testing-and-troubleshooting.md](docs/testing-and-troubleshooting.md)
 
 ## Components
 
